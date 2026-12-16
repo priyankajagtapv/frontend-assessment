@@ -538,8 +538,8 @@ nav a:hover, .footer-links a:hover {
 
 .benefit-grid article {
   padding: 30px 20px;
-  border: 1px solid #e7ede8;
-  background: white;
+  border: 1px solid #f3d71a;
+  background: #6787732b;
   border-radius: 15px;
   transition: .3s;
 }
